@@ -103,3 +103,4 @@ rental/
 | GET | /api/bills/stats/summary | Thống kê dashboard |
 | GET/POST | /api/utilities | Cấu hình đơn giá |
 # SONTV
+# rental
