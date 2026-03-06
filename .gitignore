@@ -1,0 +1,23 @@
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Node modules (nếu có)
+node_modules/
+
+# Build (nếu có)
+dist/
+build/
+target/
+
+# Env
+.env
+.env.local
