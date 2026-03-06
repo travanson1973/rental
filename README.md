@@ -102,3 +102,4 @@ rental/
 | PUT | /api/bills/:id/pay | Đánh dấu đã thu |
 | GET | /api/bills/stats/summary | Thống kê dashboard |
 | GET/POST | /api/utilities | Cấu hình đơn giá |
+# SONTV
